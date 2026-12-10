@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Світ технологій</title>
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+
+<style>
+    body {
+        margin: 0;
+        padding: 40px;
+        font-family: Arial, sans-serif;
+        background-color: #0B1020;
+        color: #FFFFFF;
+        text-align: center;
+    }
+
+   
+h1 {
+    color: #00D9FF;
+    font-size: 42px;
+    margin-top: 80px;
+    animation: appear 2s ease-in-out;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+    h2 {
+        color: #FFFFFF;
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 18px;
+        line-height: 1.5;
+    }
+
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #163B65;
+    border-radius: 12px;
+}
+
+.logo {
+    color: #00D9FF;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.menu a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 70px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #163B65;
+    width: 280px;
+    min-height: 170px;
+    padding: 20px;
+    border-radius: 12px;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.card h2 {
+    color: #00D9FF;
+    font-size: 20px;
+}
+
+.card p {
+    color: #FFFFFF;
+    font-size: 14px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+footer {
+    margin-top: 100px;
+    padding: 20px;
+    background-color: #163B65;
+    border-radius: 12px;
+    color: #FFFFFF;
+    font-size: 14px;
+}
+
+.banner {
+    width: 80%;
+    max-width: 1000px;
+    height: auto;
+    margin-top: 30px;
+    border-radius: 12px;
+    transition: transform 0.4s ease;
+}
+.banner:hover {
+    transform: scale(1.03);
+}
+
+.animation-section {
+    margin-top: 60px;
+    text-align: center;
+}
+
+#techCanvas {
+    background-color: #163B65;
+    border: 2px solid #00D9FF;
+    border-radius: 12px;
+    max-width: 100%;
+}
+
+.svg-section {
+    margin-top: 50px;
+    padding: 20px;
+    background-color: #163B65;
+    border-radius: 12px;
+}
+
+.svg-section h2 {
+    color: #00D9FF;
+}
+
+.icons-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.icons-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.icon-item {
+    width: 220px;
+    padding: 25px;
+    background-color: #172b45;
+    border-radius: 15px;
+    color: white;
+}
+
+.icon-item i {
+    font-size: 45px;
+    color: #00d4ff;
+    margin-bottom: 15px;
+}
+
+.icon-item h3 {
+    color: #00d4ff;
+}
+
+
+.svg-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.svg-section img {
+    width: 300px;
+    height: auto;
+    margin: 20px 0;
+}
+
+.svg-section p {
+    color: white;
+    font-size: 18px;
+}
+
+</style>
+
+</head>
+<body>
+
+<nav class="menu">
+    <div class="logo">TECHNOLOGY</div>
+    <a href="#">Головна</a>
+    <a href="#about">Про технології</a>
+    <a href="#innovations">Інновації</a>
+    <a href="#contacts">Контакти</a>
+</nav>
+
+
+    <h1>МАЙБУТНЄ ПОЧИНАЄТЬСЯ СЬОГОДНІ</h1>
+    <p>Технології, що змінюють наш світ</p>
+
+<img src="images/technology_banner.png"
+     alt="Банер про сучасні технології"
+     class="banner">
+
+
+    
+<section class="cards" id="about">
+
+    <div class="card">
+        <h2>Штучний інтелект</h2>
+        <p>Системи, що навчаються та допомагають людині.</p>
+    </div>
+
+    <div class="card">
+        <h2>Цифрові технології</h2>
+        <p>Нові можливості для спілкування та роботи.</p>
+    </div>
+
+    <div class="card" id="innovations">
+        <h2>Інновації майбутнього</h2>
+        <p>Технологічні рішення для кращого майбутнього.</p>
+    </div>
+
+</section>
+
+<footer id="contacts">
+    <p>© 2026 Світ технологій</p>
+    <p>Сучасні технології — наше майбутнє!</p>
+</footer>
+
+<section class="animation-section">
+    <h2>Технології в русі</h2>
+    <canvas id="techCanvas" width="600" height="200"></canvas>
+</section>
+
+
+<script>
+    const canvas = document.getElementById("techCanvas");
+    const ctx = canvas.getContext("2d");
+
+    let x = 30;
+    let y = 100;
+    let speed = 2;
+
+    function animate() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        ctx.beginPath();
+        ctx.arc(x, y, 20, 0, Math.PI * 2);
+        ctx.fillStyle = "#00D9FF";
+        ctx.fill();
+
+        x += speed;
+
+        if (x > canvas.width - 20 || x < 20) {
+            speed = -speed;
+        }
+
+        requestAnimationFrame(animate);
+    }
+
+    animate();
+</script>
+
+<section class="svg-section">
+    <h2>SVG-анімація</h2>
+
+    <svg width="300" height="150" viewBox="0 0 300 150">
+        <circle cx="50" cy="75" r="25" fill="#00D9FF">
+            <animate
+                attributeName="cx"
+                from="50"
+                to="250"
+                dur="3s"
+                repeatCount="indefinite"
+                direction="alternate"/>
+        </circle>
+    </svg>
+</section>
+
+<section class="icons-section">
+    <h2>Наш світ технологій</h2>
+
+    <div class="icons-container">
+        <div class="icon-item">
+            <i class="fa-solid fa-laptop"></i>
+            <h3>Комп'ютери</h3>
+            <p>Сучасні пристрої для роботи та навчання.</p>
+        </div>
+
+        <div class="icon-item">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+            <h3>Смартфони</h3>
+            <p>Мобільні технології у повсякденному житті.</p>
+        </div>
+
+        <div class="icon-item">
+            <i class="fa-solid fa-wifi"></i>
+            <h3>Інтернет</h3>
+            <p>Світ інформації та безмежних можливостей.</p>
+        </div>
+    </div>
+</section>
+
+<section class="svg-section">
+    <h2>Наші технології</h2>
+    <img src="computer.svg" alt="Векторне зображення комп'ютера">
+    <p>Сучасні технології відкривають нові можливості.</p>
+</section>
+
+</body>
+</html>
